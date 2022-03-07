@@ -1,7 +1,7 @@
 Name = Abdulkerim
 * Worked on today: Worked on Front end by adding angular files to our project
 * Being Worked on Tomorrow: Continue working on front end pages in html css and ts (referencing storyboard)
-* Blockers: 
+* Blockers: N/A
 * Escalation: N/A
 
 Name = Andrew
@@ -11,19 +11,19 @@ Name = Andrew
 * Escalation: N/A
 
 Name = Dat Vo
-* Worked on today: Started working on the 
-* Being Worked on Tomorrow: 
-* Blockers: 
+* Worked on today: Looked into the blob storage for azure and worked on the BL. 
+* Being Worked on Tomorrow: Continue working on the business layer.
+* Blockers: N/A
 * Escalation: N/A
 
 Name = Nicolas
-* Worked on today: Worked on the models for the project. Added the models to a google docs so everyone is familiar with the naming conventions.
-* Being Worked on Tomorrow: 
-* Blockers: 
+* Worked on today: Looked into blob and how that is going to work with the database.
+* Being Worked on Tomorrow: Finish looking about the blob storage and start API once finished.
+* Blockers: N/A
 * Escalation: N/A
 
 Name = Roberto
 * Worked on today: Worked on the DL for our project. Added the IRepo and SQLRepo as well as did some work with basic functions inside the sql repo.
-* Being Worked on Tomorrow: 
+* Being Worked on Tomorrow: Add more methods to the data layer.
 * Blockers: Had an initial issue with Git not tracking IRepo.
 * Escalation: N/A
