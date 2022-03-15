@@ -23,7 +23,7 @@ Name = Nicolas
 * Escalation: N/A
 
 Name = Roberto
-Worked on today: Added more test cases for BL. Removed unused code from project. Helped Andrew with the Front end bug due to the backend API URL being different than what was in the front end.
-Being Worked on Tomorrow: Add more unit tests and help out the front end with messaging functionality/uploading an image.
-Blockers: N/A
-Escalation: N/A
+* Worked on today: Added more test cases for BL. Removed unused code from project. Helped Andrew with the Front end bug due to the backend API URL being different than what was in the front end.
+* Being Worked on Tomorrow: Add more unit tests and help out the front end with messaging functionality/uploading an image.
+* Blockers: N/A
+* Escalation: N/A
